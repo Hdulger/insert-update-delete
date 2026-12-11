@@ -11,7 +11,7 @@ where SupplierID=150;
 
 update Products
 Set UnitPrice =UnitPrice+UnitPrice*.15
-where SupplierID=150
+where SupplierID=150;
 
 select ProductName, CompanyName from Products inner join Suppliers on Suppliers.SupplierID=Products.SupplierID;
 
