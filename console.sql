@@ -22,4 +22,5 @@ where SupplierID=150;
 delete from Suppliers
 where SupplierID=150;
 
+select * from Products;
 select * from Suppliers;
